@@ -1,0 +1,12 @@
+suenot-profile embeds subsets of these fonts in the generated SVGs:
+
+Schibsted Grotesk
+  Copyright 2022 The Schibsted Grotesk Project Authors
+  SIL Open Font License 1.1, https://openfontlicense.org
+
+JetBrains Mono
+  Copyright 2020 The JetBrains Mono Project Authors
+  SIL Open Font License 1.1, https://openfontlicense.org
+
+Clawd, the pixel character, is drawn after Anthropic's Claude Code mascot,
+as on suenot.com.

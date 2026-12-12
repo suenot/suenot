@@ -1,0 +1,637 @@
+{
+  "$schema": "https://www.suenot.com/profile.schema.json",
+  "schema": 1,
+  "site": "https://www.suenot.com",
+  "version": "0.11.0",
+  "person": {
+    "name": "Eugen Soloviov",
+    "handle": "suenot",
+    "tagline": "Fullstack · DevOps · Algotrading Developer",
+    "description": "Building algorithmic trading platforms, HFT infrastructure, and AI-powered developer tools. Trading since 2011.",
+    "badge": "CEO @ Marketmaker.cc | CTO @ Cmdop.com",
+    "motto": "// I'm too lazy, so I automate everything",
+    "since": {
+      "code": 1998,
+      "dev": 2006,
+      "trading": 2011
+    }
+  },
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "suenot",
+      "url": "https://github.com/suenot"
+    },
+    {
+      "name": "Telegram",
+      "handle": "@suenot",
+      "url": "https://t.me/suenot"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "suenot",
+      "url": "https://www.linkedin.com/in/suenot/"
+    },
+    {
+      "name": "Email",
+      "handle": "suenot@gmail.com",
+      "url": "mailto:suenot@gmail.com"
+    },
+    {
+      "name": "Stack Overflow",
+      "handle": "eugen-soloviov",
+      "url": "https://stackoverflow.com/users/937966/eugen-soloviov"
+    },
+    {
+      "name": "Habr",
+      "handle": "suenot",
+      "url": "https://habr.com/ru/users/suenot/"
+    },
+    {
+      "name": "GitHub Packages",
+      "handle": "suenot",
+      "url": "https://github.com/suenot?tab=packages"
+    },
+    {
+      "name": "Docker Hub",
+      "handle": "suenot",
+      "url": "https://hub.docker.com/u/suenot"
+    },
+    {
+      "name": "PyPI",
+      "handle": "suenot",
+      "url": "https://pypi.org/user/suenot/"
+    },
+    {
+      "name": "crates.io",
+      "handle": "suenot",
+      "url": "https://crates.io/users/suenot"
+    },
+    {
+      "name": "npm",
+      "handle": "~suenot",
+      "url": "https://www.npmjs.com/~suenot"
+    },
+    {
+      "name": "X / Twitter",
+      "handle": "@suenot",
+      "url": "https://x.com/suenot"
+    },
+    {
+      "name": "Instagram",
+      "handle": "evgeniy.soloviov",
+      "url": "https://www.instagram.com/evgeniy.soloviov/"
+    },
+    {
+      "name": "Facebook",
+      "handle": "soloviov.evgeniy",
+      "url": "https://www.facebook.com/soloviov.evgeniy/"
+    }
+  ],
+  "featured": [
+    {
+      "name": "Marketmaker.cc",
+      "url": "https://marketmaker.cc",
+      "host": "marketmaker.cc",
+      "icon": "https://www.suenot.com/projects/marketmaker.svg",
+      "title": "CEO",
+      "role": "founder",
+      "status": "active",
+      "years": [
+        2024,
+        "now"
+      ],
+      "tags": [
+        "Go",
+        "TypeScript",
+        "QuestDB",
+        "DuckDB"
+      ],
+      "description": "Algorithmic trading platform & scalping terminal. 60+ crypto exchanges, real-time data, backtesting engine."
+    },
+    {
+      "name": "Cmdop.com",
+      "url": "https://cmdop.com",
+      "host": "cmdop.com",
+      "icon": "https://www.suenot.com/projects/cmdop-com.png",
+      "title": "CTO",
+      "role": "founder",
+      "status": "active",
+      "years": [
+        2025,
+        "now"
+      ],
+      "tags": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "AI Agents"
+      ],
+      "description": "Remote server management via AI agents. Telegram/Discord/Slack bots, browser automation, skills marketplace. CTO and frontend developer since 2025."
+    },
+    {
+      "name": "Reforms.ai",
+      "url": "https://reforms.ai/",
+      "host": "reforms.ai",
+      "icon": "https://www.suenot.com/projects/reforms-ai.svg",
+      "title": null,
+      "role": "founder",
+      "status": "active",
+      "years": [
+        2026
+      ],
+      "tags": [
+        "Next.js",
+        "Notion",
+        "AI"
+      ],
+      "description": "Runs client work from the Notion you already use: calls, website forms and follow-ups land in Notion. Nothing to move, nothing new to learn."
+    },
+    {
+      "name": "Profitmaker.cc",
+      "url": "https://profitmaker.cc",
+      "host": "profitmaker.cc",
+      "icon": "https://www.suenot.com/projects/profitmaker-cc.png",
+      "title": null,
+      "role": "founder",
+      "status": "wip",
+      "years": [
+        2017,
+        "now"
+      ],
+      "tags": [
+        "TypeScript",
+        "React",
+        "Vite"
+      ],
+      "description": "Founder and full-stack developer of an open-source React/Vite trading terminal for self-hosting, expandable with modules."
+    },
+    {
+      "name": "listingapis.com",
+      "url": "https://listingapis.com",
+      "host": "listingapis.com",
+      "icon": "https://www.suenot.com/projects/listingapis-com.png",
+      "title": null,
+      "role": "founder",
+      "status": "active",
+      "years": [
+        2025,
+        "now"
+      ],
+      "tags": [
+        "Next.js",
+        "Postgres",
+        "Listing"
+      ],
+      "description": "Listing announcements API for crypto exchanges — data platform plus dashboard."
+    },
+    {
+      "name": "gaia",
+      "url": "https://github.com/suenot/gaia",
+      "host": null,
+      "icon": "https://www.suenot.com/projects/gaia.svg",
+      "title": null,
+      "role": "founder",
+      "status": "active",
+      "years": [
+        2026
+      ],
+      "tags": [
+        "Python",
+        "Camoufox",
+        "Gemini",
+        "Veo 3"
+      ],
+      "description": "Drives Gemini, Veo 3 and NotebookLM through a logged-in Camoufox session, no API keys. 14 stars, 214 tests."
+    },
+    {
+      "name": "Vasya",
+      "url": "https://github.com/suenot/vasya",
+      "host": null,
+      "icon": "https://www.suenot.com/projects/vasya.png",
+      "title": null,
+      "role": "founder",
+      "status": "paused",
+      "years": [
+        2026
+      ],
+      "tags": [
+        "TypeScript",
+        "Rust",
+        "Telegram"
+      ],
+      "description": "The Telegram Client for Deep Focus — minimalist Telegram client (TypeScript + Rust backend)."
+    },
+    {
+      "name": "macpurge",
+      "url": "https://github.com/suenot",
+      "host": null,
+      "icon": "https://www.suenot.com/projects/macpurge.png",
+      "title": null,
+      "role": "founder",
+      "status": "paused",
+      "years": [
+        2026
+      ],
+      "tags": [
+        "TypeScript",
+        "macOS"
+      ],
+      "description": "Developer-focused macOS disk cleaner utility."
+    }
+  ],
+  "posts": [
+    {
+      "title": "How I choose models for Codex subagents",
+      "description": "A router selects Luna or Sol before a Codex subagent starts. Here is how it works, what the Django runs cost, and where the benchmark falls short.",
+      "url": "https://www.suenot.com/blog/codex-subagent-model-routing/",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "Sixteen open-source Jev alternatives and what each one does",
+      "description": "A practical guide to Laya, Kev, GLiNER2.5-Decide, and thirteen more typed-decision projects, including their limits for Codex subagent routing.",
+      "url": "https://www.suenot.com/blog/jev-open-source-alternatives/",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "Replacing Uptime Kuma with Cloudflare Workers: a monitor that survives the server",
+      "description": "How I moved monitoring outside the server with Cloudflare Workers, D1, a public status page, and Telegram notifications for outages and recovery.",
+      "url": "https://www.suenot.com/blog/uptime-kuma-to-cloudflare-workers-monitoring/",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "Buzz: Put Claude Code and Codex in the Same Room",
+      "description": "Your Claude Code is in one terminal, your Codex is in another, and you are the copy-paste layer between them. Buzz is Block's open-source workspace where agents join channels as members with their own keys — here is how the ACP harness wires them up, what it actually buys you, and what is not finished yet.",
+      "url": "https://www.suenot.com/blog/buzz-claude-code-codex/",
+      "date": "2026-08-11"
+    },
+    {
+      "title": "Last30Days: How an Engagement-Ranked Research Agent Actually Works",
+      "description": "A source-checked look at how Last30Days researches Reddit, X, YouTube, Hacker News, and Polymarket from a local machine, ranks results, removes duplicates, and handles failures.",
+      "url": "https://www.suenot.com/blog/last30days-research-agent/",
+      "date": "2026-08-07"
+    }
+  ],
+  "labels": {
+    "present": "present",
+    "available": "Available for new projects",
+    "stats": {
+      "dev": "Years in dev",
+      "trading": "Years trading",
+      "stars": "GitHub stars",
+      "repos": "GitHub repos"
+    },
+    "roles": {
+      "founder": "Founder",
+      "hired": "Employee",
+      "partner": "Partner"
+    },
+    "status": {
+      "active": "active",
+      "wip": "wip",
+      "concept": "concept",
+      "paused": "paused",
+      "left": "left",
+      "rip": "rip"
+    },
+    "sections": {
+      "projects": {
+        "eyebrow": "projects",
+        "heading": "What I'm building",
+        "intro": "Across my own products, open-source tools, and HFT infrastructure research."
+      },
+      "tech": {
+        "eyebrow": "tech stack",
+        "heading": "Technologies I use"
+      },
+      "contact": {
+        "eyebrow": "contact",
+        "heading": "Get in touch"
+      },
+      "activity": {
+        "eyebrow": "contributions",
+        "heading": "Code activity",
+        "intro": "Yearly contribution activity across GitHub and GitLab."
+      },
+      "writing": {
+        "eyebrow": "blog",
+        "heading": "Blog",
+        "intro": "Thoughts on development, algorithmic trading, and building products."
+      }
+    }
+  },
+  "tech": [
+    {
+      "name": "Languages",
+      "primary": true,
+      "items": [
+        {
+          "name": "TypeScript",
+          "color": "#3178C6"
+        },
+        {
+          "name": "JavaScript",
+          "color": "#EAD41C"
+        },
+        {
+          "name": "Python",
+          "color": "#3776AB"
+        },
+        {
+          "name": "Go",
+          "color": "#0095D5"
+        }
+      ]
+    },
+    {
+      "name": "Languages (basics)",
+      "primary": false,
+      "items": [
+        {
+          "name": "Swift",
+          "color": "#f05139"
+        },
+        {
+          "name": "Zig",
+          "color": "#F7A41D"
+        },
+        {
+          "name": "Rust",
+          "color": "#CE7F3E"
+        },
+        {
+          "name": "Lua",
+          "color": "#6E87C8"
+        },
+        {
+          "name": "C++",
+          "color": "#00599C"
+        },
+        {
+          "name": "C#",
+          "color": "#239120"
+        },
+        {
+          "name": "Kotlin",
+          "color": "#7F52FF"
+        },
+        {
+          "name": "Haskell",
+          "color": "#8b4b87"
+        }
+      ]
+    },
+    {
+      "name": "Databases",
+      "primary": false,
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "color": "#336791"
+        },
+        {
+          "name": "QuestDB",
+          "color": "#FF6B35"
+        },
+        {
+          "name": "Redis",
+          "color": "#DD0031"
+        },
+        {
+          "name": "MongoDB",
+          "color": "#118e4b"
+        },
+        {
+          "name": "DuckDB",
+          "color": "#D4C000"
+        },
+        {
+          "name": "Parquet",
+          "color": "#326CE5"
+        },
+        {
+          "name": "Tarantool",
+          "color": "#FF6B35"
+        },
+        {
+          "name": "MySQL",
+          "color": "#4479A1"
+        },
+        {
+          "name": "SQLite",
+          "color": "#4A90D9"
+        },
+        {
+          "name": "ClickHouse",
+          "color": "#FFCC01"
+        },
+        {
+          "name": "Apache Kafka",
+          "color": "#231F20"
+        },
+        {
+          "name": "Hasura",
+          "color": "#3970fd"
+        }
+      ]
+    },
+    {
+      "name": "API & Protocols",
+      "primary": false,
+      "items": [
+        {
+          "name": "GraphQL",
+          "color": "#E10098"
+        },
+        {
+          "name": "gRPC",
+          "color": "#244c5a"
+        },
+        {
+          "name": "REST",
+          "color": "#009639"
+        },
+        {
+          "name": "WebSocket",
+          "color": "#4A90D9"
+        },
+        {
+          "name": "FIX Protocol",
+          "color": "#1E3A8A"
+        }
+      ]
+    },
+    {
+      "name": "Frontend",
+      "primary": false,
+      "items": [
+        {
+          "name": "React",
+          "color": "#61DAFB"
+        },
+        {
+          "name": "Astro",
+          "color": "#FF5D01"
+        },
+        {
+          "name": "Vue",
+          "color": "#42b883"
+        },
+        {
+          "name": "Svelte",
+          "color": "#f96743"
+        },
+        {
+          "name": "Angular",
+          "color": "#DD0031"
+        },
+        {
+          "name": "SwiftUI",
+          "color": "#FA7343"
+        },
+        {
+          "name": "UIKit",
+          "color": "#147EFB"
+        },
+        {
+          "name": "Apache ECharts",
+          "color": "#AA344D"
+        },
+        {
+          "name": "React Stockcharts",
+          "color": "#61DAFB"
+        }
+      ]
+    },
+    {
+      "name": "Cross-platform",
+      "primary": false,
+      "items": [
+        {
+          "name": "Electron",
+          "color": "#47848F"
+        },
+        {
+          "name": "Ionic",
+          "color": "#3880FF"
+        },
+        {
+          "name": "Capacitor",
+          "color": "#119EFF"
+        }
+      ]
+    },
+    {
+      "name": "Exchange APIs",
+      "primary": false,
+      "items": [
+        {
+          "name": "CCXT",
+          "color": "#4CAF50"
+        },
+        {
+          "name": "Binance",
+          "color": "#F0B90B"
+        },
+        {
+          "name": "Bybit",
+          "color": "#F7A600"
+        },
+        {
+          "name": "GateIO",
+          "color": "#2354E6"
+        },
+        {
+          "name": "MEXC",
+          "color": "#1DA2B4"
+        },
+        {
+          "name": "Bitget",
+          "color": "#00CEA8"
+        },
+        {
+          "name": "Tinkoff Invest",
+          "color": "#FFDD2D"
+        }
+      ]
+    },
+    {
+      "name": "DevOps & Infra",
+      "primary": false,
+      "items": [
+        {
+          "name": "Docker",
+          "color": "#2496ED"
+        },
+        {
+          "name": "Docker Compose",
+          "color": "#2496ED"
+        },
+        {
+          "name": "Docker Swarm",
+          "color": "#2496ED"
+        },
+        {
+          "name": "Kubernetes",
+          "color": "#326CE5"
+        },
+        {
+          "name": "containerd",
+          "color": "#575757"
+        },
+        {
+          "name": "CRI-O",
+          "color": "#294172"
+        },
+        {
+          "name": "Nginx",
+          "color": "#009639"
+        },
+        {
+          "name": "Apache",
+          "color": "#D22128"
+        },
+        {
+          "name": "Traefik",
+          "color": "#24A1C1"
+        },
+        {
+          "name": "Istio",
+          "color": "#466BB0"
+        },
+        {
+          "name": "Ingress",
+          "color": "#326CE5"
+        },
+        {
+          "name": "Gateway API",
+          "color": "#326CE5"
+        },
+        {
+          "name": "Dokploy",
+          "color": "#7C3AED"
+        },
+        {
+          "name": "Terraform",
+          "color": "#7B42BC"
+        },
+        {
+          "name": "Argo CD",
+          "color": "#EF7B4D"
+        },
+        {
+          "name": "Pulumi",
+          "color": "#8A3391"
+        },
+        {
+          "name": "Prometheus",
+          "color": "#E6522C"
+        },
+        {
+          "name": "Grafana",
+          "color": "#F46800"
+        }
+      ]
+    }
+  ]
+}

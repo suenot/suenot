@@ -1,0 +1,36 @@
+name: README
+
+# Re-render the profile every day from https://www.suenot.com/profile.json,
+# the site's contributions API and GitHub. Output is deterministic, so a day
+# without changes makes no commit.
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['src/**', 'package.json', 'bun.lock', '.github/workflows/readme.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git add -A README.md assets data
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Render README from suenot.com'
+          git push
