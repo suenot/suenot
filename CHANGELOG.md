@@ -7,6 +7,23 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-12
+
+### Added
+
+- Code activity as an isometric city: a block per day of the last year, as tall as that day's commits (GitHub and GitLab). The city rises week by week behind one playhead, and a beacon blinks on the busiest day. Under it: active days, longest and current streak.
+- "Last 30 days": the public repos with the most commits this month, with a tick per day. Private repos are dropped at fetch time, so their names never reach `data/` or the README.
+- "Code on GitHub": the languages of the public repos as one bar with shares, on top of the tech stack.
+
+### Changed
+
+- The README loads faster: about 166 KB gzipped for a desktop view instead of 203 KB, 23 images instead of 26.
+  - Images are linked straight from raw.githubusercontent.com; `github.com/.../raw/` answered every image with a redirect first.
+  - Font subsets carry only kerning: no ligature, alternate or hinting tables (about a third smaller).
+  - Odometer digits are one strip per tile, placed with `<use>` (the stats band went from 37 KB to 10 KB).
+  - Blocks that always sit together are one image: the hero with the stats, each section head with its content.
+- Project icons follow the site: vector icons (Marketmaker, Profitmaker, Reforms.ai, gaia) are drawn inline as SVG, a few hundred bytes each; raster ones are 72 px WebP instead of PNG. The new Profitmaker logo (no background) and Marketmaker in white on dark come with this.
+
 ## [1.0.0] - 2026-12-12
 
 ### Added

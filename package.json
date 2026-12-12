@@ -1,6 +1,6 @@
 {
   "name": "suenot-profile",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Animated GitHub profile README for github.com/suenot, generated from suenot.com/profile.json",

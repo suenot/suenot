@@ -39,18 +39,27 @@ export class Svg {
   private defs: string[] = [];
   private css: string[] = [];
   private seq = 0;
+  private sides: { top: boolean; right: boolean; bottom: boolean; left: boolean } | null = null;
 
-  constructor(readonly w: number, readonly h: number, readonly t: Theme, readonly title: string) {}
+  /** h and title may be set at the end: tiles that stack several blocks know them only then. */
+  constructor(readonly w: number, public h: number, readonly t: Theme, public title: string) {}
 
   id(prefix = 'i'): string {
     return prefix + this.seq++;
   }
 
-  text(face: Face, size: number, x: number, y: number, s: string, o: TextOpts = {}): string {
+  /** Record characters drawn in `face`, so its subset has them. */
+  glyphs(face: Face, s: string): void {
     let set = this.used.get(face);
     if (!set) this.used.set(face, (set = new Set()));
     for (const ch of s) set.add(ch);
-    const a = ['class="' + FACES[face].family + (o.cls ? ' ' + o.cls : '') + '"', 'x="' + n(x) + '"', 'y="' + n(y) + '"', 'font-size="' + n(size) + '"'];
+  }
+
+  /** x and y may be lists, one position per character, as SVG allows. */
+  text(face: Face, size: number, x: number | number[], y: number | number[], s: string, o: TextOpts = {}): string {
+    this.glyphs(face, s);
+    const pos = (v: number | number[]) => (Array.isArray(v) ? v.map(n).join(' ') : n(v));
+    const a = ['class="' + FACES[face].family + (o.cls ? ' ' + o.cls : '') + '"', 'x="' + pos(x) + '"', 'y="' + pos(y) + '"', 'font-size="' + n(size) + '"'];
     a.push('fill="' + (o.fill ?? this.t.ink) + '"');
     if (o.anchor && o.anchor !== 'start') a.push('text-anchor="' + o.anchor + '"');
     if (o.tracking) a.push('letter-spacing="' + n(o.tracking * size) + '"');
@@ -77,6 +86,14 @@ export class Svg {
   /** Background and the outer rails. Tiles stack, so each draws its top edge and the last one its bottom. */
   frame(sides: { top?: boolean; right?: boolean; bottom?: boolean; left?: boolean } = {}): this {
     const { top = true, right = true, bottom = false, left = true } = sides;
+    this.sides = { top, right, bottom, left };
+    return this;
+  }
+
+  /** The frame is drawn at render time, when the final height is known. */
+  private frameParts(): string[] {
+    if (!this.sides) return [];
+    const { top, right, bottom, left } = this.sides;
     const { w, h, t } = this;
     const lines = [
       top && 'M0 .5H' + w,
@@ -84,8 +101,7 @@ export class Svg {
       left && 'M.5 0V' + h,
       right && 'M' + n(w - 0.5) + ' 0V' + h,
     ].filter(Boolean);
-    this.body.unshift('<rect width="' + w + '" height="' + h + '" fill="' + t.bg + '"/>', lines.length ? '<path d="' + lines.join('') + '" stroke="' + t.lineStrong + '" fill="none"/>' : '');
-    return this;
+    return ['<rect width="' + w + '" height="' + h + '" fill="' + t.bg + '"/>', lines.length ? '<path d="' + lines.join('') + '" stroke="' + t.lineStrong + '" fill="none"/>' : ''];
   }
 
   async render(): Promise<string> {
@@ -101,6 +117,7 @@ export class Svg {
       '<title id="t">' + esc(this.title) + '</title>' +
       '<style>' + fonts.join('') + BASE + this.css.join('') + '</style>' +
       (this.defs.length ? '<defs>' + this.defs.join('') + '</defs>' : '') +
+      this.frameParts().join('') +
       this.body.join('') +
       '</svg>\n'
     );

@@ -104,13 +104,22 @@ export function vmetrics(face: Face, size: number) {
   return { cap: (os2?.sCapHeight || f.ascender * 0.7) * scale, descender: -f.descender * scale };
 }
 
+/**
+ * Subset options. Only kerning is kept: ligatures and contextual forms are off
+ * in the SVGs anyway, and keeping every GSUB feature pulled alternates, small
+ * caps and fractions into the closure (a label subset went from 4.7 KB to 2.6 KB).
+ * GPOS stays so the browser kerns exactly as positions() measures. name and
+ * post stay: some font sanitizers reject a font without them.
+ */
+const LEAN = { keepFeatures: ['kern'], noHinting: true, dropTables: ['GSUB', 'GDEF', 'STAT', 'gasp', 'DSIG', 'meta'] };
+
 /** A WOFF2 subset of `face` with exactly these characters, base64. */
 export async function embed(face: Face, chars: Set<string>): Promise<string> {
   const text = [...chars].sort().join('');
   const key = face + '|' + text;
   if (!subsets.has(key)) {
     const { file, wght } = FACES[face];
-    const woff2: Buffer = await subsetFont(await source(file), text, { targetFormat: 'woff2', variationAxes: { wght } });
+    const woff2: Buffer = await subsetFont(await source(file), text, { targetFormat: 'woff2', variationAxes: { wght }, ...LEAN } as any);
     subsets.set(key, woff2.toString('base64'));
   }
   return subsets.get(key)!;

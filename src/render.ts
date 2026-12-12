@@ -17,8 +17,10 @@ import { DARK, LIGHT, type Theme } from './theme.ts';
 import { tiles } from './tiles/index.ts';
 
 const ROOT = new URL('../', import.meta.url).pathname;
-// <source srcset> is not rewritten like a relative <img src>, so it is absolute.
-const RAW = 'https://github.com/suenot/suenot/raw/master/assets';
+// Direct raw.githubusercontent.com URLs: GitHub keeps them as they are (no camo
+// proxy), while github.com/.../raw/... and relative paths answer with a 302 first,
+// about a second per image on a slow link.
+const RAW = 'https://raw.githubusercontent.com/suenot/suenot/master/assets';
 const PHONE = '(max-width: 600px)';
 const DARK_Q = '(prefers-color-scheme: dark)';
 
@@ -42,7 +44,7 @@ function picture(tile: Tile): string {
     '<source media="' + PHONE + ' and ' + DARK_Q + '" srcset="' + RAW + '/phone/dark/' + f + '">' +
     '<source media="' + PHONE + '" srcset="' + RAW + '/phone/light/' + f + '">' +
     '<source media="' + DARK_Q + '" srcset="' + RAW + '/dark/' + f + '">' +
-    '<img src="./assets/light/' + f + '" width="' + tile.width + '" align="top" alt="' + alt + '">' +
+    '<img src="' + RAW + '/light/' + f + '" width="' + tile.width + '" align="top" alt="' + alt + '">' +
     '</picture>';
   return tile.href ? '<a href="' + esc(tile.href) + '">' + img + '</a>' : img;
 }
@@ -88,7 +90,7 @@ async function main() {
     const page = (theme: 'light' | 'dark', phone: boolean) =>
       rows.map((r) => r.join('')).join('<br>')
         .replace(/<source[^>]*>/g, '')
-        .replace(/src=".\/assets\/light\//g, 'src="../assets/' + (phone ? 'phone/' : '') + theme + '/');
+        .replaceAll('src="' + RAW + '/light/', 'src="../assets/' + (phone ? 'phone/' : '') + theme + '/');
     const doc = (theme: 'light' | 'dark', phone: boolean) =>
       '<!doctype html><meta charset="utf-8"><style>body{margin:0;padding:24px;background:' + (theme === 'dark' ? '#0d1117' : '#fff') + '}main{max-width:' + (phone ? 360 : 830) + 'px;margin:auto;line-height:1.5;font-size:16px}img{max-width:100%;vertical-align:top}br{display:none}a{display:inline}</style><main><p align="center">' + page(theme, phone).replace(/<br>/g, '\n') + '</p></main>';
     await mkdir(ROOT + 'preview', { recursive: true });

@@ -2,9 +2,32 @@
  * Odometer digits: each digit is a strip of 0-9 behind a mask that rolls to
  * its value once. The last digits roll an extra turn, like a real counter.
  * The resting position is the plain number, so reduced motion shows it still.
+ *
+ * The strip is one <text> with a position per glyph, defined once per tile and
+ * size and placed with <use>: thirty <text> elements per digit made the stats
+ * tile 30 KB of markup.
  */
 import { measure, vmetrics, type Face } from './fonts.ts';
-import { anim, n, type Svg } from './svg.ts';
+import { n, anim, type Svg } from './svg.ts';
+
+const TURNS = 2;
+const strips = new WeakMap<Svg, Map<string, string>>();
+
+/** The id of a 0-9 strip (TURNS + 1 times over), centred in a digit cell of width w. */
+function strip(s: Svg, face: Face, size: number, fill: string, w: number, step: number): string {
+  let byKey = strips.get(s);
+  if (!byKey) strips.set(s, (byKey = new Map()));
+  const key = face + size + fill;
+  let id = byKey.get(key);
+  if (id) return id;
+  id = s.id('st');
+  byKey.set(key, id);
+  const digits = '0123456789'.repeat(TURNS + 1);
+  const xs = [...digits].map((d) => (w - measure(face, d, size)) / 2);
+  const ys = [...digits].map((_, i) => i * step);
+  s.def(s.text(face, size, xs, ys, digits, { fill }).replace('<text ', '<text id="' + id + '" '));
+  return id;
+}
 
 export function odometer(s: Svg, face: Face, size: number, x: number, y: number, value: string, delay: number, fill = s.t.ink, tracking = -0.03): { svg: string; width: number } {
   const digitW = Math.max(...'0123456789'.split('').map((d) => measure(face, d, size)));
@@ -12,6 +35,7 @@ export function odometer(s: Svg, face: Face, size: number, x: number, y: number,
   const step = size * 1.05;
   const chars = [...value];
   const digitsTotal = chars.filter((c) => /[0-9]/.test(c)).length;
+  const id = strip(s, face, size, fill, digitW, step);
   const mask = s.id('o');
   let cx = x;
   let digitIndex = 0;
@@ -25,12 +49,10 @@ export function odometer(s: Svg, face: Face, size: number, x: number, y: number,
     if (/[0-9]/.test(ch)) {
       const d = Number(ch);
       const fromRight = digitsTotal - 1 - digitIndex;
-      const turns = fromRight === 0 ? 2 : 1;
-      const k = turns * 10 + d;
-      const strip = Array.from({ length: turns * 10 + 10 }, (_, i) => s.text(face, size, cx + digitW / 2, y + i * step, String(i % 10), { fill, anchor: 'middle' })).join('');
+      const k = (fromRight === 0 ? TURNS : 1) * 10 + d;
       const g = s.id('od');
       s.style('.' + g + '{transform:translateY(-' + n(k * step) + 'px);animation:' + g + ' 1.5s cubic-bezier(.16,1,.3,1) ' + n(delay + digitIndex * 0.06) + 's both}@keyframes ' + g + '{from{transform:translateY(0)}}');
-      parts.push('<g class="' + g + '">' + strip + '</g>');
+      parts.push('<g class="' + g + '"><use href="#' + id + '" x="' + n(cx) + '" y="' + n(y) + '"/></g>');
       cx += digitW + tracking * size;
       digitIndex++;
     } else {

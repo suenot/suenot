@@ -1,12 +1,14 @@
 /**
  * The header: the site hero as one orchestrated moment. The kicker tick
  * draws, the name rises letter by letter out of a mask, a HUD scan sweeps
- * down it, the title dot pops in and Clawd drops onto it.
+ * down it, the title dot pops in and Clawd drops onto it. The stats band
+ * closes the image, its digits rolling in as the name settles.
  */
 import { clawd } from '../clawd.ts';
 import type { Data } from '../data.ts';
 import { measure, positions, vmetrics, wrap } from '../fonts.ts';
 import { anim, kicker, n, scan, Svg } from '../svg.ts';
+import { drawStats, statsOf } from './stats.ts';
 import type { Theme } from '../theme.ts';
 
 const TRACK = -0.045;
@@ -51,7 +53,7 @@ export function hero(d: Data, t: Theme, phone: boolean): Svg {
   const descTop = phone ? y2 + 0.12 * size + 36 : y1 - (lines.length - 1) * lh;
   const H = Math.round(phone ? descTop + (lines.length - 1) * lh + 34 : y2 + 0.1 * size + 38);
 
-  const s = new Svg(W, H, t, p.name + ': ' + p.tagline + '. ' + p.description + ' ' + p.badge);
+  const s = new Svg(W, H, t, p.name + ': ' + p.tagline + '. ' + p.description + ' ' + p.badge + ' ' + statsOf(d).map((x) => x.value + ' ' + x.label).join(', ') + '.');
   s.frame();
   s.style('@keyframes rs{from{transform:translateY(' + n(cap + size * 0.45) + 'px)}}.rs{animation-name:rs;animation-duration:.95s}');
 
@@ -81,5 +83,6 @@ export function hero(d: Data, t: Theme, phone: boolean): Svg {
 
   // Description lines follow the name.
   lines.forEach((line, i) => s.add(s.text('sans', descSize, descX, descTop + i * lh, line, { fill: t.ink2, style: anim('up', 0.6, 1.0 + i * 0.08) })));
+  s.h = drawStats(s, d, H, phone, 0.7);
   return s;
 }

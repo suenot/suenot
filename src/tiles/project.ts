@@ -64,7 +64,12 @@ export const project = (f: Featured, i: number, total: number): Draw => (d: Data
   s.add(
     '<g style="' + anim('fade', 0.5, delay) + '">' +
       (icon
-        ? '<rect x="' + P + '" y="' + P + '" width="' + iconS + '" height="' + iconS + '" rx="' + n(iconS * 0.22) + '" fill="' + t.panel + '"/><image href="' + icon + '" x="' + P + '" y="' + P + '" width="' + iconS + '" height="' + iconS + '" clip-path="url(#' + clip + ')"/>'
+        ? '<rect x="' + P + '" y="' + P + '" width="' + iconS + '" height="' + iconS + '" rx="' + n(iconS * 0.22) + '" fill="' + t.panel + '"/><g clip-path="url(#' + clip + ')">' +
+          ('svg' in icon
+            ? // The site's SVG drawn inline; currentColor icons take the theme's ink, as on the site.
+              '<svg x="' + P + '" y="' + P + '" width="' + iconS + '" height="' + iconS + '" viewBox="' + icon.viewBox + '" color="' + t.ink + '">' + icon.svg + '</svg>'
+            : '<image href="' + icon.uri + '" x="' + P + '" y="' + P + '" width="' + iconS + '" height="' + iconS + '"/>') +
+          '</g>'
         : '<rect x="' + P + '" y="' + P + '" width="' + iconS + '" height="' + iconS + '" rx="' + n(iconS * 0.22) + '" fill="' + t.strong + '"/>' + s.text('display', iconS * 0.5, P + iconS / 2, P + iconS * 0.68, f.name[0].toUpperCase(), { anchor: 'middle' })) +
       '<rect x="' + (P + 0.5) + '" y="' + (P + 0.5) + '" width="' + (iconS - 1) + '" height="' + (iconS - 1) + '" rx="' + n(iconS * 0.22) + '" fill="none" stroke="' + t.line + '"/>' +
     '</g>',
