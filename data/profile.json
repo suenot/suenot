@@ -2,7 +2,7 @@
   "$schema": "https://www.suenot.com/profile.schema.json",
   "schema": 1,
   "site": "https://www.suenot.com",
-  "version": "0.11.0",
+  "version": "0.11.1",
   "person": {
     "name": "Eugen Soloviov",
     "handle": "suenot",
@@ -151,7 +151,7 @@
       "name": "Profitmaker.cc",
       "url": "https://profitmaker.cc",
       "host": "profitmaker.cc",
-      "icon": "https://www.suenot.com/projects/profitmaker-cc.png",
+      "icon": "https://www.suenot.com/projects/profitmaker.svg",
       "title": null,
       "role": "founder",
       "status": "wip",
