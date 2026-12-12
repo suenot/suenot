@@ -6,7 +6,7 @@
       "id": "github",
       "label": "GitHub",
       "status": "ok",
-      "total": 12624,
+      "total": 12628,
       "days": [
         {
           "date": "2025-12-13",
@@ -1242,7 +1242,7 @@
         },
         {
           "date": "2026-12-12",
-          "count": 27
+          "count": 31
         }
       ]
     },
@@ -1250,7 +1250,7 @@
       "id": "gitlab",
       "label": "GitLab · gitlab.com",
       "status": "ok",
-      "total": 3742,
+      "total": 3743,
       "days": [
         {
           "date": "2025-12-30",
@@ -1986,7 +1986,7 @@
         },
         {
           "date": "2026-12-12",
-          "count": 11
+          "count": 12
         }
       ]
     }
