@@ -10,17 +10,17 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 19686162
+      "bytes": 19707662
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 16205728
+      "bytes": 16281711
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 4969857
+      "bytes": 4977694
     },
     {
       "name": "Zig",
@@ -35,7 +35,7 @@
     {
       "name": "Other",
       "color": null,
-      "bytes": 3219354
+      "bytes": 3220205
     }
   ]
 }

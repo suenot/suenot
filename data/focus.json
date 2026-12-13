@@ -1,6 +1,6 @@
 {
-  "from": "2026-11-12",
-  "to": "2026-12-12",
+  "from": "2026-11-13",
+  "to": "2026-12-13",
   "repos": [
     {
       "name": "suenot/chatgpt-auto",
@@ -30,6 +30,25 @@
         {
           "date": "2026-12-05",
           "count": 5
+        }
+      ]
+    },
+    {
+      "name": "suenot/jev-bots-bench",
+      "url": "https://github.com/suenot/jev-bots-bench",
+      "commits": 28,
+      "days": [
+        {
+          "date": "2026-11-22",
+          "count": 6
+        },
+        {
+          "date": "2026-12-07",
+          "count": 1
+        },
+        {
+          "date": "2026-12-13",
+          "count": 21
         }
       ]
     },
@@ -141,21 +160,6 @@
       ]
     },
     {
-      "name": "suenot/profitmaker",
-      "url": "https://github.com/suenot/profitmaker",
-      "commits": 13,
-      "days": [
-        {
-          "date": "2026-11-12",
-          "count": 7
-        },
-        {
-          "date": "2026-11-13",
-          "count": 6
-        }
-      ]
-    },
-    {
       "name": "suenot/chatgpt-auto-website",
       "url": "https://github.com/suenot/chatgpt-auto-website",
       "commits": 11,
@@ -186,33 +190,6 @@
       ]
     },
     {
-      "name": "suenot/claude-cache-timer",
-      "url": "https://github.com/suenot/claude-cache-timer",
-      "commits": 10,
-      "days": [
-        {
-          "date": "2026-11-12",
-          "count": 2
-        },
-        {
-          "date": "2026-11-14",
-          "count": 1
-        },
-        {
-          "date": "2026-11-23",
-          "count": 3
-        },
-        {
-          "date": "2026-11-24",
-          "count": 1
-        },
-        {
-          "date": "2026-11-26",
-          "count": 3
-        }
-      ]
-    },
-    {
       "name": "suenot/tradersdk",
       "url": "https://github.com/suenot/tradersdk",
       "commits": 10,
@@ -232,17 +209,25 @@
       ]
     },
     {
-      "name": "suenot/jev-bots-bench",
-      "url": "https://github.com/suenot/jev-bots-bench",
-      "commits": 7,
+      "name": "suenot/claude-cache-timer",
+      "url": "https://github.com/suenot/claude-cache-timer",
+      "commits": 8,
       "days": [
         {
-          "date": "2026-11-22",
-          "count": 6
+          "date": "2026-11-14",
+          "count": 1
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-11-23",
+          "count": 3
+        },
+        {
+          "date": "2026-11-24",
           "count": 1
+        },
+        {
+          "date": "2026-11-26",
+          "count": 3
         }
       ]
     },
@@ -289,6 +274,17 @@
       ]
     },
     {
+      "name": "suenot/profitmaker",
+      "url": "https://github.com/suenot/profitmaker",
+      "commits": 6,
+      "days": [
+        {
+          "date": "2026-11-13",
+          "count": 6
+        }
+      ]
+    },
+    {
       "name": "suenot/uptimeflare",
       "url": "https://github.com/suenot/uptimeflare",
       "commits": 6,
@@ -312,17 +308,6 @@
         {
           "date": "2026-12-07",
           "count": 1
-        }
-      ]
-    },
-    {
-      "name": "suenot/distract-blocker",
-      "url": "https://github.com/suenot/distract-blocker",
-      "commits": 5,
-      "days": [
-        {
-          "date": "2026-11-12",
-          "count": 5
         }
       ]
     },
@@ -361,17 +346,6 @@
       ]
     },
     {
-      "name": "suenot/studio-focus",
-      "url": "https://github.com/suenot/studio-focus",
-      "commits": 5,
-      "days": [
-        {
-          "date": "2026-11-12",
-          "count": 5
-        }
-      ]
-    },
-    {
       "name": "suenot/claude-cache-timer-website",
       "url": "https://github.com/suenot/claude-cache-timer-website",
       "commits": 4,
@@ -405,17 +379,6 @@
       ]
     },
     {
-      "name": "suenot/studio-focus-site",
-      "url": "https://github.com/suenot/studio-focus-site",
-      "commits": 4,
-      "days": [
-        {
-          "date": "2026-11-12",
-          "count": 4
-        }
-      ]
-    },
-    {
       "name": "suenot/mvw-deploy",
       "url": "https://github.com/suenot/mvw-deploy",
       "commits": 3,
@@ -427,14 +390,47 @@
       ]
     },
     {
-      "name": "suenot/vasya-workspace",
-      "url": "https://github.com/suenot/vasya-workspace",
+      "name": "suenot/gaia-website",
+      "url": "https://github.com/suenot/gaia-website",
       "commits": 2,
       "days": [
         {
-          "date": "2026-11-12",
+          "date": "2026-11-29",
           "count": 1
         },
+        {
+          "date": "2026-12-06",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "suenot/suenot",
+      "url": "https://github.com/suenot/suenot",
+      "commits": 2,
+      "days": [
+        {
+          "date": "2026-12-12",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "suenot/mathematical-indicator-check",
+      "url": "https://github.com/suenot/mathematical-indicator-check",
+      "commits": 1,
+      "days": [
+        {
+          "date": "2026-11-23",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "suenot/vasya-engine",
+      "url": "https://github.com/suenot/vasya-engine",
+      "commits": 1,
+      "days": [
         {
           "date": "2026-11-21",
           "count": 1
