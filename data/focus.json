@@ -1,7 +1,22 @@
 {
-  "from": "2026-11-15",
-  "to": "2026-12-15",
+  "from": "2026-11-16",
+  "to": "2026-12-16",
   "repos": [
+    {
+      "name": "suenot/profitmaker",
+      "url": "https://github.com/suenot/profitmaker",
+      "commits": 133,
+      "days": [
+        {
+          "date": "2026-12-15",
+          "count": 24
+        },
+        {
+          "date": "2026-12-16",
+          "count": 109
+        }
+      ]
+    },
     {
       "name": "suenot/jev-bots-bench",
       "url": "https://github.com/suenot/jev-bots-bench",
@@ -57,6 +72,52 @@
         {
           "date": "2026-12-14",
           "count": 1
+        }
+      ]
+    },
+    {
+      "name": "suenot/vasya-workspace",
+      "url": "https://github.com/suenot/vasya-workspace",
+      "commits": 28,
+      "days": [
+        {
+          "date": "2026-11-21",
+          "count": 1
+        },
+        {
+          "date": "2026-12-14",
+          "count": 3
+        },
+        {
+          "date": "2026-12-15",
+          "count": 7
+        },
+        {
+          "date": "2026-12-16",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "name": "suenot/vasyaapp",
+      "url": "https://github.com/suenot/vasyaapp",
+      "commits": 28,
+      "days": [
+        {
+          "date": "2026-11-21",
+          "count": 1
+        },
+        {
+          "date": "2026-12-14",
+          "count": 6
+        },
+        {
+          "date": "2026-12-15",
+          "count": 6
+        },
+        {
+          "date": "2026-12-16",
+          "count": 15
         }
       ]
     },
@@ -131,13 +192,25 @@
       ]
     },
     {
-      "name": "suenot/profitmaker",
-      "url": "https://github.com/suenot/profitmaker",
-      "commits": 24,
+      "name": "suenot/vasya-engine",
+      "url": "https://github.com/suenot/vasya-engine",
+      "commits": 21,
       "days": [
         {
+          "date": "2026-11-21",
+          "count": 1
+        },
+        {
+          "date": "2026-12-14",
+          "count": 6
+        },
+        {
           "date": "2026-12-15",
-          "count": 24
+          "count": 2
+        },
+        {
+          "date": "2026-12-16",
+          "count": 12
         }
       ]
     },
@@ -217,25 +290,6 @@
       ]
     },
     {
-      "name": "suenot/vasyaapp",
-      "url": "https://github.com/suenot/vasyaapp",
-      "commits": 13,
-      "days": [
-        {
-          "date": "2026-11-21",
-          "count": 1
-        },
-        {
-          "date": "2026-12-14",
-          "count": 6
-        },
-        {
-          "date": "2026-12-15",
-          "count": 6
-        }
-      ]
-    },
-    {
       "name": "suenot/chatgpt-auto-website",
       "url": "https://github.com/suenot/chatgpt-auto-website",
       "commits": 11,
@@ -285,44 +339,6 @@
         {
           "date": "2026-12-15",
           "count": 1
-        }
-      ]
-    },
-    {
-      "name": "suenot/vasya-workspace",
-      "url": "https://github.com/suenot/vasya-workspace",
-      "commits": 11,
-      "days": [
-        {
-          "date": "2026-11-21",
-          "count": 1
-        },
-        {
-          "date": "2026-12-14",
-          "count": 3
-        },
-        {
-          "date": "2026-12-15",
-          "count": 7
-        }
-      ]
-    },
-    {
-      "name": "suenot/vasya-engine",
-      "url": "https://github.com/suenot/vasya-engine",
-      "commits": 9,
-      "days": [
-        {
-          "date": "2026-11-21",
-          "count": 1
-        },
-        {
-          "date": "2026-12-14",
-          "count": 6
-        },
-        {
-          "date": "2026-12-15",
-          "count": 2
         }
       ]
     },
