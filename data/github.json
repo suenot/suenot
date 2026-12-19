@@ -5,12 +5,12 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 26457412
+      "bytes": 26478849
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 21872363
+      "bytes": 22259552
     },
     {
       "name": "Python",
@@ -20,7 +20,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 5021316
+      "bytes": 5042504
     },
     {
       "name": "Zig",
@@ -35,7 +35,7 @@
     {
       "name": "Other",
       "color": null,
-      "bytes": 3233255
+      "bytes": 3237735
     }
   ]
 }
