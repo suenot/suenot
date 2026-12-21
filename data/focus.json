@@ -1,11 +1,11 @@
 {
-  "from": "2026-11-20",
-  "to": "2026-12-20",
+  "from": "2026-11-21",
+  "to": "2026-12-21",
   "repos": [
     {
       "name": "suenot/profitmaker",
       "url": "https://github.com/suenot/profitmaker",
-      "commits": 211,
+      "commits": 311,
       "days": [
         {
           "date": "2026-12-15",
@@ -21,14 +21,18 @@
         },
         {
           "date": "2026-12-20",
-          "count": 13
+          "count": 36
+        },
+        {
+          "date": "2026-12-21",
+          "count": 77
         }
       ]
     },
     {
       "name": "suenot/vasyaapp",
       "url": "https://github.com/suenot/vasyaapp",
-      "commits": 116,
+      "commits": 122,
       "days": [
         {
           "date": "2026-11-21",
@@ -57,13 +61,21 @@
         {
           "date": "2026-12-19",
           "count": 20
+        },
+        {
+          "date": "2026-12-20",
+          "count": 4
+        },
+        {
+          "date": "2026-12-21",
+          "count": 2
         }
       ]
     },
     {
       "name": "suenot/vasya-workspace",
       "url": "https://github.com/suenot/vasya-workspace",
-      "commits": 88,
+      "commits": 96,
       "days": [
         {
           "date": "2026-11-21",
@@ -92,13 +104,21 @@
         {
           "date": "2026-12-19",
           "count": 28
+        },
+        {
+          "date": "2026-12-20",
+          "count": 4
+        },
+        {
+          "date": "2026-12-21",
+          "count": 4
         }
       ]
     },
     {
       "name": "suenot/vasya-engine",
       "url": "https://github.com/suenot/vasya-engine",
-      "commits": 43,
+      "commits": 46,
       "days": [
         {
           "date": "2026-11-21",
@@ -127,6 +147,10 @@
         {
           "date": "2026-12-19",
           "count": 6
+        },
+        {
+          "date": "2026-12-20",
+          "count": 3
         }
       ]
     },
@@ -315,7 +339,7 @@
     {
       "name": "suenot/vasya-agent",
       "url": "https://github.com/suenot/vasya-agent",
-      "commits": 19,
+      "commits": 23,
       "days": [
         {
           "date": "2026-12-17",
@@ -328,6 +352,33 @@
         {
           "date": "2026-12-19",
           "count": 2
+        },
+        {
+          "date": "2026-12-20",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "suenot/vasya-landing-astro",
+      "url": "https://github.com/suenot/vasya-landing-astro",
+      "commits": 14,
+      "days": [
+        {
+          "date": "2026-11-21",
+          "count": 1
+        },
+        {
+          "date": "2026-12-14",
+          "count": 1
+        },
+        {
+          "date": "2026-12-19",
+          "count": 8
+        },
+        {
+          "date": "2026-12-21",
+          "count": 4
         }
       ]
     },
@@ -346,6 +397,33 @@
         },
         {
           "date": "2026-12-16",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "suenot/crypto-themes",
+      "url": "https://github.com/suenot/crypto-themes",
+      "commits": 12,
+      "days": [
+        {
+          "date": "2026-11-21",
+          "count": 5
+        },
+        {
+          "date": "2026-12-04",
+          "count": 1
+        },
+        {
+          "date": "2026-12-19",
+          "count": 2
+        },
+        {
+          "date": "2026-12-20",
+          "count": 2
+        },
+        {
+          "date": "2026-12-21",
           "count": 2
         }
       ]
@@ -385,48 +463,6 @@
         {
           "date": "2026-12-15",
           "count": 1
-        }
-      ]
-    },
-    {
-      "name": "suenot/crypto-themes",
-      "url": "https://github.com/suenot/crypto-themes",
-      "commits": 10,
-      "days": [
-        {
-          "date": "2026-11-21",
-          "count": 5
-        },
-        {
-          "date": "2026-12-04",
-          "count": 1
-        },
-        {
-          "date": "2026-12-19",
-          "count": 2
-        },
-        {
-          "date": "2026-12-20",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "name": "suenot/vasya-landing-astro",
-      "url": "https://github.com/suenot/vasya-landing-astro",
-      "commits": 10,
-      "days": [
-        {
-          "date": "2026-11-21",
-          "count": 1
-        },
-        {
-          "date": "2026-12-14",
-          "count": 1
-        },
-        {
-          "date": "2026-12-19",
-          "count": 8
         }
       ]
     },
@@ -480,6 +516,29 @@
       ]
     },
     {
+      "name": "suenot/youtube-automation-prepare",
+      "url": "https://github.com/suenot/youtube-automation-prepare",
+      "commits": 6,
+      "days": [
+        {
+          "date": "2026-11-23",
+          "count": 2
+        },
+        {
+          "date": "2026-12-08",
+          "count": 1
+        },
+        {
+          "date": "2026-12-12",
+          "count": 1
+        },
+        {
+          "date": "2026-12-21",
+          "count": 2
+        }
+      ]
+    },
+    {
       "name": "suenot/gaia",
       "url": "https://github.com/suenot/gaia",
       "commits": 5,
@@ -524,17 +583,6 @@
         },
         {
           "date": "2026-12-17",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "name": "suenot/claude-cache-timer-website",
-      "url": "https://github.com/suenot/claude-cache-timer-website",
-      "commits": 4,
-      "days": [
-        {
-          "date": "2026-11-26",
           "count": 4
         }
       ]
