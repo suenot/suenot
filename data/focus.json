@@ -1,11 +1,11 @@
 {
-  "from": "2026-11-21",
-  "to": "2026-12-21",
+  "from": "2026-11-22",
+  "to": "2026-12-22",
   "repos": [
     {
       "name": "suenot/profitmaker",
       "url": "https://github.com/suenot/profitmaker",
-      "commits": 311,
+      "commits": 353,
       "days": [
         {
           "date": "2026-12-15",
@@ -25,19 +25,19 @@
         },
         {
           "date": "2026-12-21",
-          "count": 77
+          "count": 85
+        },
+        {
+          "date": "2026-12-22",
+          "count": 34
         }
       ]
     },
     {
       "name": "suenot/vasyaapp",
       "url": "https://github.com/suenot/vasyaapp",
-      "commits": 122,
+      "commits": 191,
       "days": [
-        {
-          "date": "2026-11-21",
-          "count": 1
-        },
         {
           "date": "2026-12-14",
           "count": 6
@@ -52,35 +52,35 @@
         },
         {
           "date": "2026-12-17",
-          "count": 43
+          "count": 45
         },
         {
           "date": "2026-12-18",
-          "count": 20
+          "count": 40
         },
         {
           "date": "2026-12-19",
-          "count": 20
+          "count": 40
         },
         {
           "date": "2026-12-20",
-          "count": 4
+          "count": 8
         },
         {
           "date": "2026-12-21",
-          "count": 2
+          "count": 12
+        },
+        {
+          "date": "2026-12-22",
+          "count": 14
         }
       ]
     },
     {
       "name": "suenot/vasya-workspace",
       "url": "https://github.com/suenot/vasya-workspace",
-      "commits": 96,
+      "commits": 113,
       "days": [
-        {
-          "date": "2026-11-21",
-          "count": 1
-        },
         {
           "date": "2026-12-14",
           "count": 3
@@ -111,19 +111,19 @@
         },
         {
           "date": "2026-12-21",
-          "count": 4
+          "count": 8
+        },
+        {
+          "date": "2026-12-22",
+          "count": 14
         }
       ]
     },
     {
       "name": "suenot/vasya-engine",
       "url": "https://github.com/suenot/vasya-engine",
-      "commits": 46,
+      "commits": 54,
       "days": [
-        {
-          "date": "2026-11-21",
-          "count": 1
-        },
         {
           "date": "2026-12-14",
           "count": 6
@@ -151,6 +151,14 @@
         {
           "date": "2026-12-20",
           "count": 3
+        },
+        {
+          "date": "2026-12-21",
+          "count": 3
+        },
+        {
+          "date": "2026-12-22",
+          "count": 6
         }
       ]
     },
@@ -198,6 +206,33 @@
       ]
     },
     {
+      "name": "suenot/vasya-agent",
+      "url": "https://github.com/suenot/vasya-agent",
+      "commits": 38,
+      "days": [
+        {
+          "date": "2026-12-17",
+          "count": 12
+        },
+        {
+          "date": "2026-12-18",
+          "count": 12
+        },
+        {
+          "date": "2026-12-19",
+          "count": 4
+        },
+        {
+          "date": "2026-12-20",
+          "count": 8
+        },
+        {
+          "date": "2026-12-22",
+          "count": 2
+        }
+      ]
+    },
+    {
       "name": "suenot/jev-bots-bench",
       "url": "https://github.com/suenot/jev-bots-bench",
       "commits": 37,
@@ -217,6 +252,33 @@
         {
           "date": "2026-12-14",
           "count": 8
+        }
+      ]
+    },
+    {
+      "name": "suenot/keybook-app",
+      "url": "https://github.com/suenot/keybook-app",
+      "commits": 35,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "count": 15
+        },
+        {
+          "date": "2026-12-15",
+          "count": 1
+        },
+        {
+          "date": "2026-12-16",
+          "count": 14
+        },
+        {
+          "date": "2026-12-17",
+          "count": 2
+        },
+        {
+          "date": "2026-12-22",
+          "count": 3
         }
       ]
     },
@@ -256,13 +318,13 @@
       ]
     },
     {
-      "name": "suenot/keybook-app",
-      "url": "https://github.com/suenot/keybook-app",
-      "commits": 32,
+      "name": "suenot/keybook-core",
+      "url": "https://github.com/suenot/keybook-core",
+      "commits": 28,
       "days": [
         {
           "date": "2026-12-14",
-          "count": 15
+          "count": 13
         },
         {
           "date": "2026-12-15",
@@ -270,11 +332,15 @@
         },
         {
           "date": "2026-12-16",
-          "count": 14
+          "count": 7
         },
         {
           "date": "2026-12-17",
-          "count": 2
+          "count": 3
+        },
+        {
+          "date": "2026-12-22",
+          "count": 4
         }
       ]
     },
@@ -314,116 +380,24 @@
       ]
     },
     {
-      "name": "suenot/keybook-core",
-      "url": "https://github.com/suenot/keybook-core",
-      "commits": 24,
+      "name": "suenot/vasya-landing-astro",
+      "url": "https://github.com/suenot/vasya-landing-astro",
+      "commits": 17,
       "days": [
         {
           "date": "2026-12-14",
-          "count": 13
-        },
-        {
-          "date": "2026-12-15",
           "count": 1
         },
         {
-          "date": "2026-12-16",
-          "count": 7
+          "date": "2026-12-19",
+          "count": 8
         },
         {
-          "date": "2026-12-17",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "name": "suenot/vasya-agent",
-      "url": "https://github.com/suenot/vasya-agent",
-      "commits": 23,
-      "days": [
-        {
-          "date": "2026-12-17",
-          "count": 11
-        },
-        {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "count": 6
         },
         {
-          "date": "2026-12-19",
-          "count": 2
-        },
-        {
-          "date": "2026-12-20",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "name": "suenot/vasya-landing-astro",
-      "url": "https://github.com/suenot/vasya-landing-astro",
-      "commits": 14,
-      "days": [
-        {
-          "date": "2026-11-21",
-          "count": 1
-        },
-        {
-          "date": "2026-12-14",
-          "count": 1
-        },
-        {
-          "date": "2026-12-19",
-          "count": 8
-        },
-        {
-          "date": "2026-12-21",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "name": "suenot/crypto-logos",
-      "url": "https://github.com/suenot/crypto-logos",
-      "commits": 13,
-      "days": [
-        {
-          "date": "2026-11-21",
-          "count": 8
-        },
-        {
-          "date": "2026-11-25",
-          "count": 3
-        },
-        {
-          "date": "2026-12-16",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "name": "suenot/crypto-themes",
-      "url": "https://github.com/suenot/crypto-themes",
-      "commits": 12,
-      "days": [
-        {
-          "date": "2026-11-21",
-          "count": 5
-        },
-        {
-          "date": "2026-12-04",
-          "count": 1
-        },
-        {
-          "date": "2026-12-19",
-          "count": 2
-        },
-        {
-          "date": "2026-12-20",
-          "count": 2
-        },
-        {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "count": 2
         }
       ]
@@ -497,6 +471,17 @@
       ]
     },
     {
+      "name": "suenot/terminal-workspace",
+      "url": "https://github.com/suenot/terminal-workspace",
+      "commits": 8,
+      "days": [
+        {
+          "date": "2026-12-22",
+          "count": 8
+        }
+      ]
+    },
+    {
       "name": "suenot/claude-cache-timer",
       "url": "https://github.com/suenot/claude-cache-timer",
       "commits": 7,
@@ -512,6 +497,90 @@
         {
           "date": "2026-11-26",
           "count": 3
+        }
+      ]
+    },
+    {
+      "name": "suenot/crypto-themes",
+      "url": "https://github.com/suenot/crypto-themes",
+      "commits": 7,
+      "days": [
+        {
+          "date": "2026-12-04",
+          "count": 1
+        },
+        {
+          "date": "2026-12-19",
+          "count": 2
+        },
+        {
+          "date": "2026-12-20",
+          "count": 2
+        },
+        {
+          "date": "2026-12-21",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "suenot/gaia",
+      "url": "https://github.com/suenot/gaia",
+      "commits": 7,
+      "days": [
+        {
+          "date": "2026-11-22",
+          "count": 1
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1
+        },
+        {
+          "date": "2026-12-07",
+          "count": 1
+        },
+        {
+          "date": "2026-12-08",
+          "count": 2
+        },
+        {
+          "date": "2026-12-22",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "suenot/local-llm",
+      "url": "https://github.com/suenot/local-llm",
+      "commits": 7,
+      "days": [
+        {
+          "date": "2026-12-15",
+          "count": 5
+        },
+        {
+          "date": "2026-12-22",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "suenot/vasyaapp-native",
+      "url": "https://github.com/suenot/vasyaapp-native",
+      "commits": 6,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "count": 1
+        },
+        {
+          "date": "2026-12-17",
+          "count": 4
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
         }
       ]
     },
@@ -539,24 +608,16 @@
       ]
     },
     {
-      "name": "suenot/gaia",
-      "url": "https://github.com/suenot/gaia",
+      "name": "suenot/crypto-logos",
+      "url": "https://github.com/suenot/crypto-logos",
       "commits": 5,
       "days": [
         {
-          "date": "2026-11-22",
-          "count": 1
+          "date": "2026-11-25",
+          "count": 3
         },
         {
-          "date": "2026-12-06",
-          "count": 1
-        },
-        {
-          "date": "2026-12-07",
-          "count": 1
-        },
-        {
-          "date": "2026-12-08",
+          "date": "2026-12-16",
           "count": 2
         }
       ]
@@ -569,55 +630,6 @@
         {
           "date": "2026-11-23",
           "count": 5
-        }
-      ]
-    },
-    {
-      "name": "suenot/vasyaapp-native",
-      "url": "https://github.com/suenot/vasyaapp-native",
-      "commits": 5,
-      "days": [
-        {
-          "date": "2026-12-14",
-          "count": 1
-        },
-        {
-          "date": "2026-12-17",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "name": "suenot/claude-cache-timer-workspace",
-      "url": "https://github.com/suenot/claude-cache-timer-workspace",
-      "commits": 4,
-      "days": [
-        {
-          "date": "2026-11-26",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "name": "suenot/uptimeflare",
-      "url": "https://github.com/suenot/uptimeflare",
-      "commits": 4,
-      "days": [
-        {
-          "date": "2026-11-22",
-          "count": 1
-        },
-        {
-          "date": "2026-11-25",
-          "count": 1
-        },
-        {
-          "date": "2026-11-26",
-          "count": 1
-        },
-        {
-          "date": "2026-12-07",
-          "count": 1
         }
       ]
     }
