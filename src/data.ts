@@ -3,7 +3,7 @@
  * good copy and rendering works offline.
  *
  *   profile.json        https://www.suenot.com/profile.json (schema 1)
- *   contributions.json  https://www.suenot.com/api/contributions (GitHub + GitLab)
+ *   contributions.json  https://www.suenot.com/api/activity, else /api/contributions (GitHub + GitLab)
  *   github.json         GitHub GraphQL: public repos, stars and languages of own non-fork repos
  *   focus.json          GitHub GraphQL: commits per public repo over the last 30 days
  *   icons/<slug>.svg    featured project icons: the site's SVG, cleaned, drawn as vector
