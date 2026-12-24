@@ -7,6 +7,17 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-24
+
+### Fixed
+
+- The activity city is up to date every day. It read a slow live API that timed out on most runs, so the calendar stayed at an old date while the rest of the README moved on. It now reads the site's daily snapshot (`/api/activity`) and asks the live API only when the snapshot is missing, partial or older than two days.
+- When GitHub or GitLab is unavailable, its earlier days stay in the calendar instead of disappearing from the totals.
+
+### Changed
+
+- Data that could not be refreshed shows as a warning on the Actions run page.
+
 ## [1.1.0] - 2026-12-12
 
 ### Added

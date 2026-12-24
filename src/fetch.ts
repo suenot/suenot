@@ -8,6 +8,7 @@
  */
 import { mkdir, readdir, rm } from 'node:fs/promises';
 import sharp from 'sharp';
+import { isFresh, merge, type Payload } from './contributions.ts';
 import { DATA, slug, type Contributions, type Focus, type GitHub, type Language, type Profile } from './data.ts';
 
 const SITE = 'https://www.suenot.com';
@@ -17,12 +18,15 @@ const UA = { 'User-Agent': 'suenot-profile (+https://github.com/suenot/suenot)' 
 
 const save = (name: string, value: unknown) => Bun.write(DATA + name, JSON.stringify(value, null, 2) + '\n');
 
-async function getJson(url: string): Promise<any> {
+async function getJson(url: string, timeout = 30_000): Promise<any> {
   if (url.startsWith('file://')) return Bun.file(new URL(url).pathname).json();
-  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(30_000) });
+  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(timeout) });
   if (!res.ok) throw new Error(url + ': HTTP ' + res.status);
   return res.json();
 }
+
+/** In GitHub Actions a warning shows on the run page, so stale data is visible. */
+const warn = (text: string) => console.warn((process.env.GITHUB_ACTIONS ? '::warning::' : '') + text);
 
 async function step(name: string, run: () => Promise<void>): Promise<boolean> {
   try {
@@ -30,7 +34,7 @@ async function step(name: string, run: () => Promise<void>): Promise<boolean> {
     console.log('ok   ' + name);
     return true;
   } catch (err) {
-    console.warn('keep ' + name + ' (cached): ' + (err as Error).message);
+    warn('keep ' + name + ' (cached): ' + (err as Error).message);
     return false;
   }
 }
@@ -43,15 +47,15 @@ async function profile(): Promise<Profile> {
 }
 
 async function contributions(): Promise<void> {
-  const c = (await getJson(SITE + '/api/contributions')) as Contributions;
-  const ok = c.sources?.filter((s) => s.status === 'ok' && Array.isArray(s.days));
-  if (!ok?.length) throw new Error('no source with data');
-  // Keep only what the calendar needs; drop empty days to keep the diff small.
-  await save('contributions.json', {
-    from: c.from,
-    to: c.to,
-    sources: ok.map((s) => ({ id: s.id, label: s.label, status: s.status, total: s.total ?? s.days.reduce((a, d) => a + d.count, 0), days: s.days.filter((d) => d.count > 0) })),
-  });
+  const ask = (path: string, timeout: number): Promise<Payload | null> =>
+    getJson(SITE + path, timeout).catch((err) => (warn(path + ': ' + (err as Error).message), null));
+  const snapshot = await ask('/api/activity', 30_000);
+  // The live function may take up to its own 60 s limit.
+  const live = isFresh(snapshot) ? null : await ask('/api/contributions', 70_000);
+  const cache = Bun.file(DATA + 'contributions.json');
+  const { data, kept } = merge(snapshot, live, (await cache.exists()) ? ((await cache.json()) as Contributions) : null);
+  if (kept.length) warn('contributions: ' + kept.join(', ') + ' unavailable, cached days kept');
+  await save('contributions.json', data);
 }
 
 async function token(): Promise<string> {
