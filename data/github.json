@@ -1,26 +1,26 @@
 {
-  "repos": 1198,
+  "repos": 1202,
   "stars": 786,
   "languages": [
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 31092827
+      "bytes": 31389783
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 23975653
+      "bytes": 24237666
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 17388486
+      "bytes": 17503116
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 5093932
+      "bytes": 5102624
     },
     {
       "name": "Zig",
@@ -35,7 +35,7 @@
     {
       "name": "Other",
       "color": null,
-      "bytes": 3268407
+      "bytes": 3515841
     }
   ]
 }
