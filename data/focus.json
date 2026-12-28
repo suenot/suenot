@@ -1,11 +1,11 @@
 {
-  "from": "2026-11-27",
-  "to": "2026-12-27",
+  "from": "2026-11-28",
+  "to": "2026-12-28",
   "repos": [
     {
       "name": "suenot/profitmaker",
       "url": "https://github.com/suenot/profitmaker",
-      "commits": 517,
+      "commits": 525,
       "days": [
         {
           "date": "2026-12-15",
@@ -49,14 +49,18 @@
         },
         {
           "date": "2026-12-27",
-          "count": 17
+          "count": 19
+        },
+        {
+          "date": "2026-12-28",
+          "count": 6
         }
       ]
     },
     {
       "name": "suenot/tradersdk",
       "url": "https://github.com/suenot/tradersdk",
-      "commits": 372,
+      "commits": 376,
       "days": [
         {
           "date": "2026-11-28",
@@ -88,7 +92,7 @@
         },
         {
           "date": "2026-12-27",
-          "count": 6
+          "count": 10
         }
       ]
     },
@@ -264,7 +268,7 @@
     {
       "name": "suenot/terminal-workspace",
       "url": "https://github.com/suenot/terminal-workspace",
-      "commits": 41,
+      "commits": 43,
       "days": [
         {
           "date": "2026-12-22",
@@ -288,7 +292,11 @@
         },
         {
           "date": "2026-12-27",
-          "count": 4
+          "count": 5
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
         }
       ]
     },
@@ -586,6 +594,60 @@
       ]
     },
     {
+      "name": "suenot/macpurge",
+      "url": "https://github.com/suenot/macpurge",
+      "commits": 21,
+      "days": [
+        {
+          "date": "2026-12-25",
+          "count": 18
+        },
+        {
+          "date": "2026-12-27",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "suenot/youtube-automation-prepare",
+      "url": "https://github.com/suenot/youtube-automation-prepare",
+      "commits": 21,
+      "days": [
+        {
+          "date": "2026-12-08",
+          "count": 1
+        },
+        {
+          "date": "2026-12-12",
+          "count": 1
+        },
+        {
+          "date": "2026-12-21",
+          "count": 2
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2
+        },
+        {
+          "date": "2026-12-25",
+          "count": 2
+        },
+        {
+          "date": "2026-12-26",
+          "count": 3
+        },
+        {
+          "date": "2026-12-27",
+          "count": 7
+        },
+        {
+          "date": "2026-12-28",
+          "count": 3
+        }
+      ]
+    },
+    {
       "name": "suenot/gaia",
       "url": "https://github.com/suenot/gaia",
       "commits": 20,
@@ -628,17 +690,6 @@
         {
           "date": "2026-12-27",
           "count": 2
-        }
-      ]
-    },
-    {
-      "name": "suenot/macpurge",
-      "url": "https://github.com/suenot/macpurge",
-      "commits": 18,
-      "days": [
-        {
-          "date": "2026-12-25",
-          "count": 18
         }
       ]
     },
@@ -715,29 +766,6 @@
         {
           "date": "2026-12-25",
           "count": 4
-        },
-        {
-          "date": "2026-12-27",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "name": "suenot/awesome-crypto-trading",
-      "url": "https://github.com/suenot/awesome-crypto-trading",
-      "commits": 13,
-      "days": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
-        {
-          "date": "2026-12-15",
-          "count": 7
-        },
-        {
-          "date": "2026-12-26",
-          "count": 2
         },
         {
           "date": "2026-12-27",
