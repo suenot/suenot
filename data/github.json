@@ -1,21 +1,21 @@
 {
-  "repos": 1203,
+  "repos": 1202,
   "stars": 788,
   "languages": [
     {
       "name": "Rust",
       "color": "#dea584",
-      "bytes": 31430573
+      "bytes": 31450946
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 24318200
+      "bytes": 24522099
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 17519184
+      "bytes": 17411532
     },
     {
       "name": "JavaScript",
@@ -35,7 +35,7 @@
     {
       "name": "Other",
       "color": null,
-      "bytes": 3516416
+      "bytes": 3517558
     }
   ]
 }

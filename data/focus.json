@@ -1,11 +1,11 @@
 {
-  "from": "2026-11-28",
-  "to": "2026-12-28",
+  "from": "2026-11-29",
+  "to": "2026-12-29",
   "repos": [
     {
       "name": "suenot/profitmaker",
       "url": "https://github.com/suenot/profitmaker",
-      "commits": 525,
+      "commits": 538,
       "days": [
         {
           "date": "2026-12-15",
@@ -53,7 +53,11 @@
         },
         {
           "date": "2026-12-28",
-          "count": 6
+          "count": 12
+        },
+        {
+          "date": "2026-12-29",
+          "count": 7
         }
       ]
     },
@@ -62,10 +66,6 @@
       "url": "https://github.com/suenot/tradersdk",
       "commits": 376,
       "days": [
-        {
-          "date": "2026-11-28",
-          "count": 4
-        },
         {
           "date": "2026-12-07",
           "count": 3
@@ -93,6 +93,14 @@
         {
           "date": "2026-12-27",
           "count": 10
+        },
+        {
+          "date": "2026-12-28",
+          "count": 3
+        },
+        {
+          "date": "2026-12-29",
+          "count": 1
         }
       ]
     },
@@ -268,7 +276,7 @@
     {
       "name": "suenot/terminal-workspace",
       "url": "https://github.com/suenot/terminal-workspace",
-      "commits": 43,
+      "commits": 48,
       "days": [
         {
           "date": "2026-12-22",
@@ -296,7 +304,11 @@
         },
         {
           "date": "2026-12-28",
-          "count": 1
+          "count": 2
+        },
+        {
+          "date": "2026-12-29",
+          "count": 4
         }
       ]
     },
@@ -448,6 +460,25 @@
       ]
     },
     {
+      "name": "suenot/marketglot",
+      "url": "https://github.com/suenot/marketglot",
+      "commits": 29,
+      "days": [
+        {
+          "date": "2026-12-23",
+          "count": 4
+        },
+        {
+          "date": "2026-12-24",
+          "count": 24
+        },
+        {
+          "date": "2026-12-29",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "suenot/keybook-core",
       "url": "https://github.com/suenot/keybook-core",
       "commits": 28,
@@ -475,17 +506,37 @@
       ]
     },
     {
-      "name": "suenot/marketglot",
-      "url": "https://github.com/suenot/marketglot",
+      "name": "suenot/suenot.github.io",
+      "url": "https://github.com/suenot/suenot.github.io",
       "commits": 28,
       "days": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-06",
+          "count": 1
+        },
+        {
+          "date": "2026-12-12",
+          "count": 3
+        },
+        {
+          "date": "2026-12-14",
+          "count": 1
+        },
+        {
+          "date": "2026-12-17",
           "count": 4
         },
         {
+          "date": "2026-12-19",
+          "count": 8
+        },
+        {
           "date": "2026-12-24",
-          "count": 24
+          "count": 8
+        },
+        {
+          "date": "2026-12-28",
+          "count": 3
         }
       ]
     },
@@ -521,37 +572,6 @@
         {
           "date": "2026-12-14",
           "count": 1
-        }
-      ]
-    },
-    {
-      "name": "suenot/suenot.github.io",
-      "url": "https://github.com/suenot/suenot.github.io",
-      "commits": 25,
-      "days": [
-        {
-          "date": "2026-12-06",
-          "count": 1
-        },
-        {
-          "date": "2026-12-12",
-          "count": 3
-        },
-        {
-          "date": "2026-12-14",
-          "count": 1
-        },
-        {
-          "date": "2026-12-17",
-          "count": 4
-        },
-        {
-          "date": "2026-12-19",
-          "count": 8
-        },
-        {
-          "date": "2026-12-24",
-          "count": 8
         }
       ]
     },
